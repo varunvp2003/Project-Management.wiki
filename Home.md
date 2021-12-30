@@ -11,4 +11,4 @@ Welcome to engineering exploration
 |3|TISHA KAWAD|GADAG|257|ACTING|BIO TECHNOLOGY|
 |4|SHANTALA P MENASINAKAI|HUBLI|247|DOING CRAFTS|MECHANICAL|
 
-In week 1.2 we created git hub accounts and stored our information in our wiki page. The information we gathered is about their hobbies ,branch and address
+In week 1.2 we created git hub accounts and stored  information in our wiki page. The information we gathered is about their hobbies ,branch and address
