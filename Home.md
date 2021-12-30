@@ -10,3 +10,4 @@ Welcome to engineering exploration
 |2|JAYESH SHETTI|HUBLI|237|BADMINTON|MECHANICAL|
 |3|TISHA KAWAD|GADAG|257|ACTING|BIO TECHNOLOGY|
 |4|SHANTALA P MENASINAKAI|HUBLI|247|DOING CRAFTS|MECHANICAL|
+In week 1.2 we created git hub accounts and stored our information in our wiki page
